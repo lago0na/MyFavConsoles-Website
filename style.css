@@ -1,0 +1,650 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --red: #D71313;
+    --yellow: #F7CB15;
+    --blue: #0D1282;
+    --green: #5c8001;
+
+}
+
+body {
+    font-family: Courier Prime;
+    font-size: 20px;
+    font-weight: 100;
+    background-image: url('images/bg.png');
+    background-repeat: repeat;
+    background-size: auto;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--red);
+}
+
+/*navbar*/
+.navbar {
+    padding: 13px;
+    border-bottom: 1.5px solid var(--red);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-image: url("images/bg.png");
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar .main-menu ul {
+    display: flex;
+}
+
+.navbar ul li a {
+    padding: 10px 20px;
+    transition: 0.5s;
+}
+
+.navbar ul li a:hover {
+    color: var(--blue);
+}
+
+/*footer*/
+footer {
+    font-size: 1rem;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    z-index: 999;
+    color: black;
+}
+
+/*HomePage*/
+.homepage-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    padding: 50px 0;
+}
+
+.home-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 0 40px;
+    margin-top: 0;
+}
+
+.home-text {
+    flex-grow: 1;
+    padding-right: 50px;
+    text-align: right;
+}
+
+.home-heading {
+    font-family: playfair display, Serif;
+    font-weight: 500;
+    font-size: 6rem;
+    color: black;
+
+}
+
+.home-welcome {
+    font-family: Courier Prime, monospace;
+    font-size: 1.3rem;
+    color: var(--green);
+}
+
+.home-image {
+    max-width: 750px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/*console-section*/
+
+.console-section {
+    min-height: 100vh;
+    scroll-margin-top: 50px;
+}
+
+.console-content {
+    display: flex;
+    justify-content: space-between;
+    height: auto;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+}
+
+.console-heading {
+    font-size: 9rem;
+    font-family: playfair display;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.console-text {
+    font-size: 1.7rem;
+    font-weight: 10;
+    margin: 5px 0 18px;
+}
+
+.console-image {
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: contain;
+    object-position: top;
+}
+
+.game-boy .console-image {
+    object-position: bottom;
+}
+
+/*nintendo ds*/
+.nintendo-ds .console-heading {
+    text-align: right;
+}
+
+.nintendo-ds .console-content {
+    flex-direction: row-reverse;
+}
+
+.nintendo-ds .info .info-box {
+    align-self: flex-end;
+    width: 100%;
+}
+
+.nintendo-ds .console-text {
+    text-align: right;
+}
+
+/*utulity*/
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/*Gallery*/
+
+.gallery-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 50px;
+}
+
+.gallery-heading {
+    font-family: Courier Prime, monospace;
+    font-size: 4rem;
+    font-weight: 500;
+    text-align: center;
+    padding: 10px 0;
+    color: white;
+    background: var(--blue);
+}
+
+.gallery-content {
+    border: 3px solid var(--blue);
+    padding-bottom: 40px;
+}
+
+.gallery-photos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0;
+    margin-bottom: 40px;
+}
+
+.gallery-item {
+    width: calc(25% - 20px);
+    height: auto;
+    max-width: 250px;
+    object-fit: cover;
+    aspect-ratio: 1.5 /1;
+}
+
+.gallery-video-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.gallery-video {
+    width: 80%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* contact */
+.contact-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0;
+    background: var(--green);
+}
+
+.contact-heading {
+    font-family: Courier Prime, monospace;
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 600px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--blue);
+    font-family: 'Courier Prime', monospace;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.submit-button {
+    padding: 10px 20px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.submit-button:hover {
+    background-color: var(--red);
+    color: white;
+}
+
+/*info-box*/
+
+.info-box {
+    border: 3px solid var(--blue);
+    max-width: 500px;
+}
+
+.tabs-buttons {
+    display: flex;
+    background-color: var(--blue);
+}
+
+.tab-button {
+    flex-grow: 1;
+    padding: 15px 10px;
+    border: none;
+    background-color: var(--blue);
+    color: white;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: color 0.3s;
+    font-family: Courier Prime;
+}
+
+.tab-button.active {
+    background-color: mediumblue;
+    color: var(--yellow);
+}
+
+.tab-button:hover {
+    background-color: ;
+    color: var(--yellow);
+}
+
+.tab-content-container {
+    padding: 15px;
+    height: 300px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    color: var(--blue);
+}
+
+.tab-pane {
+    display: none;
+}
+
+.tab-pane.active {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/*scroll-bar*/
+.tab-content-container::-webkit-scrollbar {
+    width: 6px;
+    background-color: transparent;
+}
+
+.tab-content-container::-webkit-scrollbar-thumb {
+    background-color: darkgrey;
+    border-radius: 10px;
+}
+
+.tab-content-container::-webkit-scrollbar-thumb:hover {
+    background-color: dimgrey;
+}
+
+/* carousel */
+.carousel-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    padding: 0 10px;
+}
+
+.slides-wrapper {
+    flex-grow: 1;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+.arrow {
+    background: none;
+    border: none;
+    color: var(--blue);
+    font-size: 4em;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 5px;
+    z-index: 10;
+    transition: color 0.2s;
+}
+
+.arrow:hover {
+    color: var(--red);
+}
+
+/* ----------------------------- */
+/*        RESPONSYWNOŚĆ          */
+/* ----------------------------- */
+
+/* --- duże tablety (max 1200px) --- */
+@media (max-width: 1200px) {
+    .console-heading {
+        font-size: 6rem;
+    }
+
+    .home-heading {
+        font-size: 4rem;
+    }
+}
+
+/* --- tablety poziomo (max 992px) --- */
+@media (max-width: 992px) {
+
+    /* navbar */
+    .navbar .main-menu ul {
+        gap: 5px;
+    }
+
+    .navbar ul li a {
+        padding: 5px 10px;
+        font-size: 0.9rem;
+    }
+
+    /* home */
+    .home-container {
+        flex-direction: column;
+        text-align: center;
+        margin: 0 20px;
+    }
+
+    .home-text {
+        padding-right: 0;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .home-image {
+        max-width: 500px;
+    }
+
+    /* console sections */
+    .console-content {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .nintendo-ds .console-content {
+        flex-direction: column;
+    }
+
+    .console-heading {
+        font-size: 5rem;
+        text-align: center;
+    }
+
+    .info-box {
+        max-width: 100%;
+    }
+
+    .image {
+        margin-top: 20px;
+    }
+
+    .console-image {
+        max-height: 350px;
+    }
+
+    /* gallery */
+    .gallery-item {
+        width: calc(33% - 20px);
+        max-width: none;
+    }
+}
+
+/* --- telefony (max 768px) --- */
+@media (max-width: 768px) {
+
+    /* navbar – wersja mobilna */
+    .navbar .main-menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .navbar ul li a {
+        font-size: 0.8rem;
+        padding: 5px 8px;
+    }
+
+    /* homepage */
+    .home-heading {
+        font-size: 3rem;
+    }
+
+    .home-welcome {
+        font-size: 1rem;
+    }
+
+    /* console sections */
+    .console-heading {
+        font-size: 3.5rem;
+    }
+
+    .console-text {
+        font-size: 1.2rem;
+    }
+
+    /* tabs */
+    .tab-button {
+        font-size: 0.9rem;
+        padding: 10px 5px;
+    }
+
+    .tab-content-container {
+        height: auto;
+        max-height: 300px;
+    }
+
+    /* gallery */
+
+    .gallery-item {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .gallery-video {
+        width: 95%;
+    }
+
+    /* contact */
+    .contact-form {
+        padding: 0 20px;
+    }
+
+    .tab-content-container {
+        height: auto !important;
+        max-height: none !important;
+    }
+
+    .carousel-container {
+        height: auto;
+        padding: 10px 0;
+        flex-direction: column;
+    }
+
+    .slides-wrapper {
+        position: relative;
+        width: 100%;
+        height: auto !important;
+        min-height: 180px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .slide {
+        position: relative;
+        width: 60%;
+        max-width: 180px;
+        height: auto;
+        display: none;
+    }
+
+    .slide.active {
+        display: block;
+    }
+
+    .arrow {
+        font-size: 2.5rem;
+        margin: 5px 0;
+    }
+}
+
+/* --- małe telefony (max 480px) --- */
+@media (max-width: 480px) {
+
+    /* navbar */
+    .navbar .main-menu ul {
+        gap: 8px;
+    }
+
+    .navbar ul li a {
+        font-size: 1rem;
+    }
+
+    /* homepage */
+    .home-heading {
+        font-size: 2.3rem;
+    }
+
+    .home-welcome {
+        font-size: 0.9rem;
+    }
+
+    /* console sections */
+    .console-heading {
+        font-size: 2.5rem;
+    }
+
+    .console-text {
+        font-size: 1rem;
+    }
+
+    .console-image {
+        max-height: 250px;
+    }
+
+    /* gallery */
+    .gallery-item {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    /* forms */
+    .contact-form label {
+        text-align: left;
+    }
+}
